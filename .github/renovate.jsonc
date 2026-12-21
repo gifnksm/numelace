@@ -26,7 +26,12 @@
 
   "packageRules": [
     {
-      "description": "Update eframe, egui, and egui_extras together to keep egui versions aligned",
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["rand", "rand_*"],
+      "groupName": "rand crates",
+      "separateMajorMinor": false
+    },
+    {
       "matchManagers": ["cargo"],
       "matchPackageNames": ["eframe", "egui", "egui_extras"],
       "groupName": "egui crates"
