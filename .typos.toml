@@ -2,6 +2,8 @@
 # Allow project name variants.
 Numelace = "Numelace"
 numelace = "numelace"
+arbitre = "arbitre"
 
 [files]
-extend-exclude = ["crates/numelace-app/src/ui/icon.rs"]
+ignore-hidden = false
+extend-exclude = [".git", "crates/numelace-app/src/ui/icon.rs"]
