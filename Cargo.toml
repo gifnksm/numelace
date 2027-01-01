@@ -12,7 +12,7 @@ license = "MIT OR Apache-2.0"
 
 [workspace.dependencies]
 better-panic = "0.3.0"
-bitflags = "2.13.2"
+bitflags = "2.13.3"
 clap = "4.6.10"
 criterion = "0.8.2"
 derive_more = "2.1.1"
